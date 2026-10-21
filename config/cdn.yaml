@@ -1,0 +1,9 @@
+kind: "CDN"
+version: "1"
+data:
+  trafficFilters:
+    rules:
+      - name: allow-aemmcp
+        when: { reqProperty: clientService, equals: "adobe/aemmcp" }
+        action: bypass
+
