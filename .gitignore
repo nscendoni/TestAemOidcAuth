@@ -112,7 +112,6 @@ keycloak/export/
 
 # Adobe CLI / Cloud Manager workspace config (personal, contains org/program/env IDs)
 .aio
-.cloudmanager/
 
 # Local workspace documentation (not required by the Cloud Manager build)
 /.workspace-docs/
