@@ -114,6 +114,9 @@ keycloak/export/
 .aio
 .cloudmanager/
 
+# Local workspace documentation (not required by the Cloud Manager build)
+/.workspace-docs/
+
 # Claude Code workspace config (personal — shared skills are tracked via .claude/skills/)
 .claude/*
 !.claude/skills
