@@ -1,4 +1,4 @@
 {
-  "inactivity.time":180000,
-  "token.renewal.interval": 6000
+  "inactivity.time":900000,
+  "token.renewal.interval": 30000
 }
