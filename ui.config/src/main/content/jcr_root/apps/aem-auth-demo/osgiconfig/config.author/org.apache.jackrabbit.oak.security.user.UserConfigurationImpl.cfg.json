@@ -1,0 +1,10 @@
+{
+  "allowDisableAnonymous":false,
+  "cacheExpiration":"$[env:principalCacheExpirationPublish;default=30000;type=Long]",
+  "defaultDepth:Integer":1,
+  "groupsPath":"/home/groups",
+  "importBehavior":"besteffort",
+  "passwordHashAlgorithm":"PBKDF2",
+  "passwordHashIterations:Integer":100000,
+  "usersPath":"/home/users"
+}
